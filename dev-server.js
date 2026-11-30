@@ -1,58 +1,47 @@
-// dev-server.js — local write server for inline post editing
-// Runs on port 4322 alongside `astro dev`. Never ships to production.
+// dev-server.js — local save server for the inline editor.
+// Runs on port 4322 alongside `astro dev` (npm run dev:edit). Never ships to
+// production; the live site saves through functions/api/edit/save.js instead.
+// Both use the same patch code, so only the blocks you changed are rewritten.
 import http from 'http';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { applyEdits, EditError, EDITABLE_PATH } from './src/lib/edit-patch.mjs';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const CONTENT_DIR = path.join(__dirname, 'src/content/blog');
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PORT = 4322;
 
-const server = http.createServer((req, res) => {
-  // CORS for localhost
-  res.setHeader('Access-Control-Allow-Origin', 'http://localhost:4321');
-  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+function send(res, status, data) {
+  res.writeHead(status, { 'Content-Type': 'application/json' });
+  res.end(JSON.stringify(data));
+}
 
+const server = http.createServer((req, res) => {
+  const origin = req.headers.origin || '';
+  if (/^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin)) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  }
   if (req.method === 'OPTIONS') { res.writeHead(204); res.end(); return; }
 
   if (req.method === 'POST' && req.url === '/save') {
     let body = '';
-    req.on('data', chunk => body += chunk);
+    req.on('data', (chunk) => { body += chunk; });
     req.on('end', () => {
       try {
-        const { slug, markdown } = JSON.parse(body);
-        if (!slug || !markdown) throw new Error('Missing slug or markdown');
-
-        // Find the file matching this slug (date-prefixed filenames)
-        const files = fs.readdirSync(CONTENT_DIR);
-        const match = files.find(f => {
-          const name = f.replace(/\.mdx?$/, '');
-          // slug may be the full filename or the date-stripped version
-          return name === slug || name.endsWith('-' + slug) || name === slug.replace(/\//g, '-');
-        });
-
-        if (!match) throw new Error(`No file found for slug: ${slug}`);
-
-        const filePath = path.join(CONTENT_DIR, match);
-        const existing = fs.readFileSync(filePath, 'utf8');
-
-        // Preserve frontmatter, replace everything after the closing ---
-        const fmEnd = existing.indexOf('---', 3);
-        if (fmEnd === -1) throw new Error('No frontmatter found');
-        const frontmatter = existing.slice(0, fmEnd + 3);
-        const newContent = frontmatter + '\n\n' + markdown.trim() + '\n';
-
-        fs.writeFileSync(filePath, newContent, 'utf8');
-        console.log(`[edit] saved ${match}`);
-
-        res.writeHead(200, { 'Content-Type': 'application/json' });
-        res.end(JSON.stringify({ ok: true, file: match }));
+        const payload = JSON.parse(body);
+        if (typeof payload.path !== 'string' || !EDITABLE_PATH.test(payload.path)) throw new EditError("This page can't be edited here");
+        const filePath = path.join(ROOT, payload.path);
+        const text = fs.readFileSync(filePath, 'utf8');
+        const result = applyEdits(text, payload);
+        const committed = result.text !== text;
+        if (committed) fs.writeFileSync(filePath, result.text, 'utf8');
+        console.log(`[edit] ${committed ? 'saved' : 'no change'} ${payload.path}`);
+        send(res, 200, { ok: true, committed, hash: result.hash, spans: result.spans, results: result.results });
       } catch (e) {
         console.error('[edit] error:', e.message);
-        res.writeHead(400, { 'Content-Type': 'application/json' });
-        res.end(JSON.stringify({ ok: false, error: e.message }));
+        send(res, e.status || 400, { ok: false, error: e.message });
       }
     });
     return;

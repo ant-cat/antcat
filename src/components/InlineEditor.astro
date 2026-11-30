@@ -1,0 +1,24 @@
+---
+// Loads the inline editor only for Anthony. Visitors download nothing extra:
+// the tiny check below looks for the editor flag cookie (set after signing in
+// with the edit key) or ?edit in the address, and only then fetches the script.
+// In `npm run dev` it always loads and saves to the local dev-server.js.
+const isDev = import.meta.env.DEV;
+---
+<script is:inline define:vars={{ isDev }}>
+  (function () {
+    var want = /[?&]edit(=|&|$)/.test(location.search);
+    var flag = /(?:^|;\s*)antcat_editor=1/.test(document.cookie);
+    if (!isDev && !want && !flag) return;
+    function load() {
+      if (!document.querySelector('[data-edit-root]')) return;
+      window.__antcatEdit = { dev: isDev, wantLogin: want };
+      var s = document.createElement('script');
+      s.src = '/scripts/inline-editor.js?v=1';
+      document.head.appendChild(s);
+    }
+    // this tag can sit above the page text, so wait until the page is parsed
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load);
+    else load();
+  })();
+</script>

@@ -1,27 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
+import InlineEditor from '../components/InlineEditor.astro';
+import { getEntry } from 'astro:content';
+
+const page = await getEntry('pages', 'about');
+const { Content, remarkPluginFrontmatter } = await page.render();
 ---
 <Base title="About">
+  <InlineEditor />
   <div style="max-width:740px">
     <div class="page-header">
       <div style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px">// who I am</div>
-      <h1 class="page-title">About 20% Are Good Ideas</h1>
+      <h1 class="page-title" data-edit-title>{page.data.title}</h1>
       <p class="page-subtitle"><em style="font-family:var(--serif);font-size:1rem">"Make each day your masterpiece."</em> <span style="color:var(--text3)">· Coach Wooden</span></p>
     </div>
 
-    <div class="article-body">
-      <p>
-        I'm Anthony Catanese... dad (who smells good according to my daughter), product person but really just love people and appreciate design, occasional builder/typer of things. I've been putting things on the internet since I was 12: starting with AOL site, Geocities, straight HTMl/CSS, and countless Wordpress intstallacross a handful of domains. Gotta say, I'm most proud of even getting the domain www.ant.cat.
-      </p>
-      <p>
-        Each time, I'd try something, restart, and lose the thread. This goal now is lean is just accept that some of the writings are self indulgent, and the experiments are to help me personally grow. My day is back to back Teams meetings help people get through blockers. If I'm out of the game, then how will I help. About these experiments, they <em>are</em> the content. I build small things, ship them, and try and be honest to myself about why it was or was not special... how it went (the wrong turns included).
-      </p>
-      <p>
-        The writing portion of the site has 20ish years of posts on it: silly things, work stuff, observations, reviews, travel stories, and whatever I was thinking about at the time...and some good tunes.
-      </p>
-      <p>
-        Also, my favorite is to spend way too much time on one tiny aspect of a site or presentation or product that does something that no person should spend so much time doing. But when the right person catches it, they say "Whoa! How did you do that?" Truly my favorite. 
-      </p>
+    <div class="article-body" data-edit-root data-edit-path="src/content/pages/about.md" data-edit-hash={remarkPluginFrontmatter.editHash}>
+      <Content />
     </div>
 
     <div style="margin-top:56px;padding-top:32px;border-top:1px solid var(--border);text-align:center">

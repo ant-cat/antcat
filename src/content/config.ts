@@ -10,4 +10,14 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { blog };
+// Text of the About and Now pages, kept in markdown so the inline editor can
+// change it the same way it changes posts.
+const pages = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    updated: z.string().optional(),
+  }),
+});
+
+export const collections = { blog, pages };
