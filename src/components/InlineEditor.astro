@@ -10,11 +10,15 @@ const isDev = import.meta.env.DEV;
     var want = /[?&]edit(=|&|$)/.test(location.search);
     var flag = /(?:^|;\s*)antcat_editor=1/.test(document.cookie);
     if (!isDev && !want && !flag) return;
-    if (!document.querySelector('[data-edit-root]')) return;
-    window.__antcatEdit = { dev: isDev, wantLogin: want };
-    var s = document.createElement('script');
-    s.src = '/scripts/inline-editor.js?v=1';
-    s.defer = true;
-    document.head.appendChild(s);
+    function load() {
+      if (!document.querySelector('[data-edit-root]')) return;
+      window.__antcatEdit = { dev: isDev, wantLogin: want };
+      var s = document.createElement('script');
+      s.src = '/scripts/inline-editor.js?v=1';
+      document.head.appendChild(s);
+    }
+    // this tag can sit above the page text, so wait until the page is parsed
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load);
+    else load();
   })();
 </script>
