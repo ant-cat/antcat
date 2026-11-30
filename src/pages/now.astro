@@ -1,38 +1,26 @@
 ---
 import Base from '../layouts/Base.astro';
 import CouchFooter from '../components/CouchFooter.astro';
-const updated = "October 2026";
+import InlineEditor from '../components/InlineEditor.astro';
+import { getEntry } from 'astro:content';
+
+const page = await getEntry('pages', 'now');
+const { Content, remarkPluginFrontmatter } = await page.render();
+const updated = page.data.updated;
 ---
 <Base title="Now" description="What Anthony Catanese is up to right now.">
+  <InlineEditor />
   <div class="page-header">
     <div style="font-family:var(--mono);font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px">// what I'm up to</div>
-    <h1 class="page-title">Now</h1>
+    <h1 class="page-title" data-edit-title>{page.data.title}</h1>
     <p class="page-subtitle">Updated {updated} · <a href="https://nownownow.com/about" target="_blank" rel="noopener" style="color:var(--text3);font-size:0.82rem">What is a now page?</a></p>
   </div>
 
   <div style="max-width:740px" class="fade-in">
 
-    <section class="now-section">
-      <h2 class="now-heading">Building</h2>
-      <p>Turning <strong>ant.cat</strong> into something that breathes... migrating 20 years of writing from WordPress and building small AI-powered experiments in public. The <a href="/experiments">experiments page</a> is where the new work lives: currently hacking on Three.js shaders, volumetric CRT projection beams, and how local LLMs and agent frameworks fit into everyday product prototyping.</p>
-      <p>By day, leading product strategy for enterprise workforce platforms at LotusOne / Aya Healthcare.</p>
-    </section>
-
-    <section class="now-section">
-      <h2 class="now-heading">Reading</h2>
-      <p>Uggg, struggle bus here. The stack keeps getting higher but not taking the time I should.</p>
-    </section>
-
-    <section class="now-section">
-      <h2 class="now-heading">Thinking about</h2>
-      <p>What it means to build software when it's become as easy as a prompt and it's as simple as an email or Excel file. Most software is designed for recurring use: retention, habit, the returning user. But some of the most meaningful and helpful things only happen once.</p>
-      <p>Always: time perception and the half-life of knowledge. Once you pass your <a href="/writing/32-doublings/">32nd doubling</a>, cumulative value matters far more than urgent friction. Software should help us feel more creative and more human without anything more.</p>
-    </section>
-
-    <section class="now-section">
-      <h2 class="now-heading">Life</h2>
-      <p>Based in Jacksonville Beach, Florida. Loving my partner, Samantha, and life. Keeping up with my 5yr old daughter and navigating kindergarten milestones. Pretend to be a surfer when the swell cooperates, daily workouts, and keeping my 1997 Jeep TJ running clean. Learning upright bass, focusing on finger plucking rhythm and walking jazz blues lines. Finding that the best ideas still come from building things vs what if'ing them to death.</p>
-    </section>
+    <div class="now-body" data-edit-root data-edit-path="src/content/pages/now.md" data-edit-hash={remarkPluginFrontmatter.editHash}>
+      <Content />
+    </div>
 
     <div style="margin-top:48px;padding-top:24px;border-top:1px solid var(--border)">
       <p style="font-family:var(--mono);font-size:0.68rem;color:var(--text3);letter-spacing:0.04em">
@@ -45,16 +33,17 @@ const updated = "October 2026";
 </Base>
 
 <style>
-.now-section { margin-bottom: 36px; }
-.now-heading {
+/* Each "## Heading" in now.md starts a section */
+.now-body :global(h2) {
   font-family: var(--mono);
   font-size: 0.68rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent);
-  margin-bottom: 12px;
+  margin: 36px 0 12px;
 }
-.now-section p { font-size: 0.95rem; color: var(--text2); line-height: 1.75; margin-bottom: 0.8em; }
-.now-section a { color: var(--accent); }
-.now-section strong { color: var(--text); }
+.now-body :global(h2:first-child) { margin-top: 0; }
+.now-body :global(p) { font-size: 0.95rem; color: var(--text2); line-height: 1.75; margin-bottom: 0.8em; }
+.now-body :global(a) { color: var(--accent); }
+.now-body :global(strong) { color: var(--text); }
 </style>

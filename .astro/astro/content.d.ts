@@ -1265,6 +1265,43 @@ declare module 'astro:content' {
   collection: "blog";
   data: InferEntrySchema<"blog">
 } & { render(): Render[".md"] };
+"2026-10-30-portrait.md": {
+	id: "2026-10-30-portrait.md";
+  slug: "portrait";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-11-21-hohohomes.md": {
+	id: "2026-11-21-hohohomes.md";
+  slug: "2026-11-21-hohohomes";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+"2026-11-28-do-you-guys-give-up.md": {
+	id: "2026-11-28-do-you-guys-give-up.md";
+  slug: "2026-11-28-do-you-guys-give-up";
+  body: string;
+  collection: "blog";
+  data: InferEntrySchema<"blog">
+} & { render(): Render[".md"] };
+};
+"pages": {
+"about.md": {
+	id: "about.md";
+  slug: "about";
+  body: string;
+  collection: "pages";
+  data: InferEntrySchema<"pages">
+} & { render(): Render[".md"] };
+"now.md": {
+	id: "now.md";
+  slug: "now";
+  body: string;
+  collection: "pages";
+  data: InferEntrySchema<"pages">
+} & { render(): Render[".md"] };
 };
 
 	};
