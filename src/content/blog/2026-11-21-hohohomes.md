@@ -97,6 +97,14 @@ Analytics went on the night of November 22, so these numbers cover the first ful
 
 **Where people came from.** Most visitors came in with no referrer at all, which usually means a link tapped in a text or typed in. After that it was Facebook (about 110), LinkedIn (about 37), Reddit (about 20) and Google search (about 12).
 
+***
+
+**Stephen Wilson Jr. - Calico Creek (Acoustic)**
+
+<iframe width="100%" style="aspect-ratio:16/9;border-radius:6px;margin:1em 0" src="https://www.youtube.com/embed/I-i8kojrS9o" frameborder="0" allowfullscreen></iframe>
+
+***
+
 ## Release notes
 
 HoHoHomes keeps changing through the season. Every release gets a note here, newest first.
