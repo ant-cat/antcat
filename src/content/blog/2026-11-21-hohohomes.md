@@ -66,9 +66,80 @@ The season is short, which is kind of the point. What I'd like to get to before 
 *This is part of my [experiments](/experiments) series (small things I build, ship, and write about).*
 
 ***
+## By the numbers
+
+Analytics went on the night of November 22, so these numbers cover the first full week after that, November 23 to 30.
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:1.2em 0 1.6em">
+<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">471</div><div style="font-size:0.85rem;color:var(--text2)">visitors, 683 page views</div></div>
+<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">91</div><div style="font-size:0.85rem;color:var(--text2)">houses added by visitors</div></div>
+<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">2 in 3</div><div style="font-size:0.85rem;color:var(--text2)">visits on a phone</div></div>
+</div>
+
+<figure style="margin:0 0 1.6em" aria-label="Daily visitors, November 23 to 30: 92, 59, 24, 18, 16, 112, 90 and 60">
+<div style="display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:1px solid var(--border);padding-top:18px">
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">92</span><div style="width:100%;height:82%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">59</span><div style="width:100%;height:53%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">24</span><div style="width:100%;height:21%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">18</span><div style="width:100%;height:16%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">16</span><div style="width:100%;height:14%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text);font-weight:600">112</span><div style="width:100%;height:100%;background:var(--amber);border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">90</span><div style="width:100%;height:80%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">60</span><div style="width:100%;height:54%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+</div>
+<div style="display:flex;gap:6px;font-family:var(--mono);font-size:0.7rem;color:var(--text3);margin-top:6px"><span style="flex:1;text-align:center">23</span><span style="flex:1;text-align:center">24</span><span style="flex:1;text-align:center">25</span><span style="flex:1;text-align:center">26</span><span style="flex:1;text-align:center">27</span><span style="flex:1;text-align:center">28</span><span style="flex:1;text-align:center">29</span><span style="flex:1;text-align:center">30</span></div>
+<figcaption style="font-size:0.8rem;color:var(--text3);margin-top:8px">Daily visitors, November 23 to 30 (days run midnight to midnight UTC)</figcaption>
+</figure>
+
+**A strong start, a quiet Thanksgiving, then the best day yet.** The first weekend brought 92 visitors, things went quiet over Thanksgiving week, and November 28 came back with 112, the most so far. November 30 had the most houses added in a single day, 27.
+
+**What people tapped.** Adding a house was by far the most common thing to do, 91 times. After that: Lit Tonight ✨ 20 times, Worth the Drive 🤩 19, Light up the block 19 (it arrived November 26), the ways to give card 17 (on its very first day, November 30), and Share 7.
+
+**Where people came from.** Most visitors came in with no referrer at all, which usually means a link tapped in a text or typed in. After that it was Facebook (about 110), LinkedIn (about 37), Reddit (about 20) and Google search (about 12).
+
 ## Release notes
 
 HoHoHomes keeps changing through the season. Every release gets a note here, newest first.
+
+### v3.0 · November 30, 2026 · Neighborhoods and giving back
+
+The busiest day of changes so far, and a few of them undo earlier decisions.
+
+- **Tag a whole neighborhood.** Some streets go all in together, so adding lights now offers 🏘️ Neighborhood next to Home and Public display. Name the area, like a loop or a subdivision, and it gets a warm named glow on the map. Anyone who's been through can tap "I drove it too" to make it glow brighter.
+- **Ways to give, inside the Santa hat.** Once you've zoomed into an area or lit a house, the Santa hat glows and wiggles with a little gold dot. Tap it for three ways to help this season: Toys for Tots, the Salvation Army Angel Tree and your local food bank. This one took three tries in one day. It started as a card above the bottom dock, which crowded the bottom and showed up too early, then became a gift button of its own, and finally got folded into the hat that was already there.
+- **A blue you-are-here dot.** Finding your location used to fly the map to you and then draw nothing, so you couldn't tell which house you were next to. Now a blue dot with an accuracy halo marks your spot and follows you while the app is open.
+- **"Displays lit."** The top bar now counts everything as displays lit. I tried splitting it into homes and public displays (54 homes · 204 ⭐), styled it, squeezed it onto one line for small phones, and then went back to one number.
+- **Typing an address does what you expect.** While there's text in the address box, the big button reads "Add lights at this address". Clear the box and "I see lights here" comes back, so only that button ever asks for your location.
+- **Public displays show up right away.** In v2.4 a display's name stayed hidden until a second person confirmed it. Now a tagged display is a named gold star straight away, including the ones that were still waiting, and every extra look counts as a vote. The confirm step is still in the code if it's needed again, and the same goes for neighborhoods.
+- **"Your home?"** Every house card has a quiet link for asking to take a house off the map, with an optional note. I see the requests and decide. The "Created by Ant.Cat" credit moved onto the map credits line.
+
+### v2.9 · November 29, 2026 · One night only
+
+- **Events that happen once.** Some of the best light nights are a single evening, like a luminaria walk or a boat parade. Displays can now list their exact nights: on the night, the star gets a Tonight tag and a ripple; between nights it looks pale and says when the next one is; after the last night it's gone.
+- **More Jacksonville.** Added Beauclerc Christmas Lights, Luminary Night at the Lighthouse, the Regatta of Lights and the Riverside Avondale Luminaria from a local guide, and fixed a few names and dates that were off.
+- **Missoula.** Holidays on Higgins in Missoula, Montana is on the map.
+- **City pages search engines can trust.** City pages and the sitemap are now built fresh on each visit from the same counts, so Google stops seeing a page as hidden right after the sitemap told it the page exists.
+
+### v2.8 · November 26, 2026 · Light up the block
+
+- **One tap from a car.** "I see lights here" now lights up the stretch of street you're on, like the 1200 block of a street, without needing the exact house. Every tap from another person makes that block glow brighter. If you do know the house, tap the glowing block and pin it, and the house takes over. If your location is off or fuzzy, or there's no named street nearby, it falls back to adding a house.
+- **Fewer pages hidden from search.** City pages no longer tell search engines to skip them when the house count can't be read for a moment.
+
+### v2.7 · November 25, 2026 · Every light stays on
+
+- **No more fading.** Back in v1.1, houses nobody had confirmed for three days dimmed until someone tapped Lit Tonight. Now every house stays lit, and each vote (Lit Tonight, Worth the Drive, or someone else adding the same house) makes its light bigger and its glow wider. Public displays keep their own dates.
+- **About 200 big light shows.** 79 public displays across Florida, plus 114 more across 21 large US metros, each of those checked against its own page or a 2026 local listing.
+- **Behind the scenes.** Loading those shows used to mean running commands in Terminal. Now there's a small admin page with a Load button for each set.
+
+### v2.6 · November 24, 2026 · Clearer when things go wrong
+
+- **Location help that helps.** Every location problem used to say the same "Couldn't get your location". Now a small card says what actually happened (location is off for the site, the phone couldn't find you, or it took too long) and how to fix it on your phone or browser. If you opened the link inside Instagram or Facebook, it tells you to open it in Safari or Chrome.
+- **Every area keeps its own glow.** Zoomed all the way out, the whole country was folding into one big glow named Jacksonville. Areas are now grouped by distance on the ground instead of on the screen, so each one keeps its own glow, count and name.
+
+### v2.5 · November 23, 2026 · Instant and shareable
+
+- **Lights on the moment you tap.** A new house lights up the second you tap Add, and the save catches up in the background. If it fails, the light fades out and asks you to try again.
+- **Share previews that say what this is.** A shared link now leads with "Let's go Christmas light hunting", the place sits in a little pill, and the message reads like a person sent it. House counts only show once an area has 20 or more homes.
 
 ### v2.4 · November 22, 2026 · Public light shows
 
