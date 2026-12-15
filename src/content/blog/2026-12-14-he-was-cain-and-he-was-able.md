@@ -2,7 +2,7 @@
 title: "He was Cain and he was able"
 date: 2026-12-14
 slug: "he-was-cain-and-he-was-able"
-categories: ["General", "Story"]
+categories: ["General", "Story", "Life"]
 tags: ["Gpa Cain", "Family", "Holly Dunn", "Daddy's Hands"]
 ---
 
