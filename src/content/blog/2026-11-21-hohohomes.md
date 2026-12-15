@@ -70,16 +70,16 @@ The season is short, which is kind of the point. What I'd like to get to before 
 ***
 ## By the numbers
 
-Analytics went on the night of November 22, so these numbers cover the first full week after that, November 23 to 30.
+Analytics went on the night of November 22, so these numbers cover the first three full weeks after that, November 23 to December 13.
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:1.2em 0 1.6em">
-<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">471</div><div style="font-size:0.85rem;color:var(--text2)">visitors, 683 page views</div></div>
-<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">91</div><div style="font-size:0.85rem;color:var(--text2)">houses added by visitors</div></div>
-<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">2 in 3</div><div style="font-size:0.85rem;color:var(--text2)">visits on a phone</div></div>
+<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">944</div><div style="font-size:0.85rem;color:var(--text2)">visitors, 1,319 page views</div></div>
+<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">203</div><div style="font-size:0.85rem;color:var(--text2)">houses added by 90 people</div></div>
+<div style="flex:1 1 140px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:14px 16px"><div style="font-family:var(--serif);font-size:2rem;line-height:1.1;color:var(--amber)">369</div><div style="font-size:0.85rem;color:var(--text2)">houses on the map, 24 cities glowing</div></div>
 </div>
 
-<figure style="margin:0 0 1.6em" aria-label="Daily visitors, November 23 to 30: 92, 59, 24, 18, 16, 112, 90 and 60">
-<div style="display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:1px solid var(--border);padding-top:18px">
+<figure style="margin:0 0 1.6em" aria-label="Daily visitors, November 23 to December 13: 92, 59, 24, 18, 16, 112, 90, 60, 68, 35, 24, 29, 83, 37, 48, 23, 20, 21, 27, 33, 25">
+<div style="display:flex;align-items:flex-end;gap:3px;height:150px;border-bottom:1px solid var(--border);padding-top:18px">
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">92</span><div style="width:100%;height:82%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">59</span><div style="width:100%;height:53%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">24</span><div style="width:100%;height:21%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
@@ -88,16 +88,61 @@ Analytics went on the night of November 22, so these numbers cover the first ful
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text);font-weight:600">112</span><div style="width:100%;height:100%;background:var(--amber);border-radius:4px 4px 0 0"></div></div>
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">90</span><div style="width:100%;height:80%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
 <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">60</span><div style="width:100%;height:54%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">68</span><div style="width:100%;height:61%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">35</span><div style="width:100%;height:31%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">24</span><div style="width:100%;height:21%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">29</span><div style="width:100%;height:26%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text);font-weight:600">83</span><div style="width:100%;height:74%;background:var(--amber);border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">37</span><div style="width:100%;height:33%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">48</span><div style="width:100%;height:43%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">23</span><div style="width:100%;height:21%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">20</span><div style="width:100%;height:18%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">21</span><div style="width:100%;height:19%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">27</span><div style="width:100%;height:24%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">33</span><div style="width:100%;height:29%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%"><span style="font-family:var(--mono);font-size:0.7rem;color:var(--text2)">25</span><div style="width:100%;height:22%;background:var(--amber);opacity:.75;border-radius:4px 4px 0 0"></div></div>
 </div>
-<div style="display:flex;gap:6px;font-family:var(--mono);font-size:0.7rem;color:var(--text3);margin-top:6px"><span style="flex:1;text-align:center">23</span><span style="flex:1;text-align:center">24</span><span style="flex:1;text-align:center">25</span><span style="flex:1;text-align:center">26</span><span style="flex:1;text-align:center">27</span><span style="flex:1;text-align:center">28</span><span style="flex:1;text-align:center">29</span><span style="flex:1;text-align:center">30</span></div>
-<figcaption style="font-size:0.8rem;color:var(--text3);margin-top:8px">Daily visitors, November 23 to 30 (days run midnight to midnight UTC)</figcaption>
+<div style="display:flex;gap:3px;font-family:var(--mono);font-size:0.7rem;color:var(--text3);margin-top:6px"><span style="flex:1;text-align:center">23</span><span style="flex:1;text-align:center">24</span><span style="flex:1;text-align:center">25</span><span style="flex:1;text-align:center">26</span><span style="flex:1;text-align:center">27</span><span style="flex:1;text-align:center">28</span><span style="flex:1;text-align:center">29</span><span style="flex:1;text-align:center">30</span><span style="flex:1;text-align:center">1</span><span style="flex:1;text-align:center">2</span><span style="flex:1;text-align:center">3</span><span style="flex:1;text-align:center">4</span><span style="flex:1;text-align:center">5</span><span style="flex:1;text-align:center">6</span><span style="flex:1;text-align:center">7</span><span style="flex:1;text-align:center">8</span><span style="flex:1;text-align:center">9</span><span style="flex:1;text-align:center">10</span><span style="flex:1;text-align:center">11</span><span style="flex:1;text-align:center">12</span><span style="flex:1;text-align:center">13</span></div>
+<figcaption style="font-size:0.8rem;color:var(--text3);margin-top:8px">Daily visitors, November 23 to December 13. December 5 was Product Hunt launch day (days run midnight to midnight UTC)</figcaption>
 </figure>
 
-**A strong start, a quiet Thanksgiving, then the best day yet.** The first weekend brought 92 visitors, things went quiet over Thanksgiving week, and November 28 came back with 112, the most so far. November 30 had the most houses added in a single day, 27.
+**Lights are a weekend thing (mostly).** After the first rush, the big days were weekends: 112 visitors on Saturday, November 28, 90 on Sunday, and 83 on launch Saturday, December 5. Since then it's settled around 20 to 50 a day, and last weekend barely bumped it (33 and 25). Houses still come in bursts, though. December 13 had 25 houses added, the most in a day since November 30.
 
-**What people tapped.** Adding a house was by far the most common thing to do, 91 times. After that: Lit Tonight ✨ 20 times, Worth the Drive 🤩 19, Light up the block 19 (it arrived November 26), the ways to give card 17 (on its very first day, November 30), and Share 7.
+**What people tapped.** Adding a house is still the main thing, 203 times. After that: the ways to give card 49, Worth the Drive 🤩 49, Lit Tonight ✨ 46, Light up the block 45, and Share 15.
 
-**Where people came from.** Most visitors came in with no referrer at all, which usually means a link tapped in a text or typed in. After that it was Facebook (about 110), LinkedIn (about 37), Reddit (about 20) and Google search (about 12).
+**Where people came from.** About 2 in 3 visitors come in with no referrer at all, which mostly means a link tapped in a text or a group chat. After that it's Facebook (about 165 across its apps), LinkedIn (about 60), Google search (about 40), Reddit (about 20), Microsoft Teams (19), and Product Hunt (3).
+
+***
+
+## The Product Hunt experiment
+
+I'd never launched anything on Product Hunt, so HoHoHomes became the test. It went live Saturday, December 5 at 12:01 AM Pacific. I picked a Saturday over a Friday because there's less competition on the weekend, and light hunting is a weekend thing anyway.
+
+The prep was real. Six gallery images and a GIF, a first comment about why I built it, a Product Hunt card on this post and on the How it works page, and a little "We're on Product Hunt today" pill on the map that only showed up on launch day. The night before, Claude and I loaded twelve of the best displays in Reno and fourteen of California's famous light neighborhoods, so anyone coming in from the West Coast wouldn't land on an empty map.
+
+The result: 5 upvotes and 42nd for the day. The top ten finished somewhere between 71 and 130.
+
+Launch day itself was a good day, 83 visitors. Product Hunt sent 1 of them. Facebook sent 7. Since then, Product Hunt has sent 3 people in all, and 5 people tapped the pill on the map.
+
+Nope, it didn't move the needle. But it was worth doing once to find out.
+
+## One comment on Hacker News
+
+Sunday night, December 13, around 11 PM, I left a comment about HoHoHomes in Hacker News' monthly "Ask HN: What are you working on?" thread. No launch, no prep, just a few lines about what it is.
+
+37 people showed up in the next hour. Hacker News has sent 35 people so far, more than ten times what Product Hunt sent.
+
+Then Monday afternoon Facebook picked up again, with about 50 people by 3 PM. Put together, Monday, December 14 already had 128 visitors by 3 PM Eastern, the best day HoHoHomes has had.
+
+## What I learned since launch
+
+**Product Hunt is a community, not a billboard.** It rewards makers who show up there all year and have people ready to upvote at midnight. I showed up for the first time with a seasonal map for families. The replies on launch day are yours to write too (Product Hunt doesn't allow AI written comments), which is fair, but it means you have to be around for it.
+
+**The audience is where people already are.** Texts, group chats and Facebook keep bringing people in. A neighbor sharing it in a local group does more than a launch on a site full of builders.
+
+**Tell people what to do.** Only about 1 in 10 visitors ever added a house. So I added a hand-drawn arrow, "Pin lights that you see!", pointing at the add button. Since it went up on December 3, 117 people have seen it and 30 of them went on to pin lights, about 1 in 4. They were already zoomed into a city, so they were probably more into it to begin with… but it's the best nudge so far.
+
+**An empty map is a bad first impression.** Every new city starts blank, and blank says "nobody's here". Preloading the big shows and the famous neighborhoods gives a first visitor something to drive to, and something to add next to.
 
 ***
 
@@ -110,6 +155,27 @@ Analytics went on the night of November 22, so these numbers cover the first ful
 ## Release notes
 
 HoHoHomes keeps changing through the season. Every release gets a note here, newest first.
+
+### v3.4 · December 14, 2026 · Tap the map to add
+
+- **Tap the map.** Zoomed in to street level, one tap on the map adds a house right where you tapped, no button first. From farther out, a tap flies you in so the next tap can pick the house. Tapping to close a card, or double-tapping to zoom, never adds one.
+- **Closer to home.** The location button now lands at street level, close enough to tell which house is yours.
+- **A clearer hint.** The address box now says "Tap the map or Add by address".
+
+### v3.3 · December 4, 2026 · Reno and California
+
+- **Reno and Sparks.** Twelve of the best displays around Reno are on the map, from Home for the Holidays at Greater Nevada Field and the Hidden Valley Parade of Lights to home shows like the Dancing Moon Court Singing Santa.
+- **California's light neighborhoods.** Fourteen neighborhoods known for going all in now glow on the map, like Christmas Tree Lane in Altadena, Candy Cane Lane in El Segundo, the Fab 40s in East Sacramento and Jingle Bell Hill in El Cajon.
+- **Behind the scenes.** The admin page can now load a whole set of neighborhoods with one tap, not just public displays.
+
+### v3.2 · December 3, 2026 · Pin lights that you see
+
+- **A little nudge.** The first time you zoom into a city, a hand-drawn arrow points at the add button and says "Pin lights that you see!" It shows once per visit, stays for three seconds after you tap or move the map, then fades.
+- **The arrow goes away.** In its first version the arrow could get stuck on screen if the map was still zooming when it appeared. Fixed the next day.
+
+### v3.1 · December 2, 2026 · Launch day
+
+- **We're on Product Hunt.** The How it works page has a Product Hunt card, and on launch day a small pill under the top bar said "We're on Product Hunt today". It switched itself on and off with the Pacific date.
 
 ### v3.0 · November 30, 2026 · Neighborhoods and giving back
 
